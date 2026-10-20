@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kaarisilta-muutokseen.fi/sitemap.xml
